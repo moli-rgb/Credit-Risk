@@ -2,7 +2,7 @@
 
 A production-ready, modular Machine Learning pipeline designed to predict loan default risks. This system helps financial institutions minimize credit risk by identifying high-risk applicants before loan approval using an optimized XGBoost architecture.
 
----
+____________________________________________________________________________________________________________________________
 
 # Performance Metrics
 
@@ -11,13 +11,13 @@ A production-ready, modular Machine Learning pipeline designed to predict loan d
 * **Precision (Default Class):** 87%
 * **Recall (Default Class):** 79%
 
----
+____________________________________________________________________________________________________________________________
 
 # Short Description
 
 This repository contains an end-to-end credit scoring pipeline built in Python. It automates data ingestion, preprocessing, hyperparameter optimization, and strict risk-based evaluation while saving the finalized model for real-time deployment.
 
----
+____________________________________________________________________________________________________________________________
 
 # Preview
 
@@ -27,7 +27,7 @@ This means the model has approximately a **95% probability of correctly distingu
 
 More importantly, it successfully identifies **79% of actual loan defaults (Recall)**, helping financial institutions reduce credit risk while maintaining a relatively low false-positive rate.
 
----
+____________________________________________________________________________________________________________________________
 
 # Features
 
@@ -42,7 +42,7 @@ More importantly, it successfully identifies **79% of actual loan defaults (Reca
 * ROC Curve visualization.
 * Model serialization using Joblib.
 
----
+____________________________________________________________________________________________________________________________
 
 # Tech Stack
 
@@ -54,7 +54,7 @@ More importantly, it successfully identifies **79% of actual loan defaults (Reca
 | Visualization    | Matplotlib, Seaborn   |
 | Serialization    | Joblib                |
 
----
+____________________________________________________________________________________________________________________________
 
 # Project Architecture
 
@@ -78,7 +78,7 @@ Risk Evaluation
         │
         ▼
 Model Export (.joblib)
-```
+____________________________________________________________________________________________________________________________
 
 Pipeline stages:
 
@@ -88,7 +88,7 @@ Pipeline stages:
 4. Evaluate using banking-oriented metrics.
 5. Save the champion model for inference.
 
----
+____________________________________________________________________________________________________________________________
 
 # Folder Structure
 
@@ -108,7 +108,7 @@ Credit Risk/
 └── README.md
 ```
 
----
+____________________________________________________________________________________________________________________________
 
 # Installation
 
@@ -130,7 +130,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
----
+____________________________________________________________________________________________________________________________
 
 # Usage
 
@@ -149,7 +149,7 @@ The pipeline will:
 * Evaluate performance.
 * Save the trained model.
 
----
+____________________________________________________________________________________________________________________________
 
 # Example Output
 
@@ -171,7 +171,7 @@ Decision: Approve - Sane (0)
 Risk Probability: 8.74%
 ```
 
----
+____________________________________________________________________________________________________________________________
 
 # Challenges
 
@@ -191,7 +191,7 @@ rather than relying solely on accuracy.
 
 Moving from a notebook-based workflow to a production-ready modular architecture required careful separation of responsibilities while preventing data leakage between training and evaluation stages.
 
----
+____________________________________________________________________________________________________________________________
 
 # Future Improvements
 
@@ -201,7 +201,7 @@ Moving from a notebook-based workflow to a production-ready modular architecture
 * Monitor model drift over time.
 * Deploy to a cloud platform (AWS, Azure, or GCP).
 
----
+____________________________________________________________________________________________________________________________
 
 # Learning Outcomes
 
